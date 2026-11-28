@@ -36,6 +36,7 @@ Il progetto consiste nello sviluppo di un simulatore in C++ del sistema Tutor au
 
 - Jacopo Zin
 - Pietro Bertipaglia
+- Giovanni di Noto
 
 ## Contributo personale di Jacopo Zin
 
